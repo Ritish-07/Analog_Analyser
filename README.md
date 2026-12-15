@@ -7,13 +7,6 @@ A hardware-level **Analog Frequency Band Analyzer** designed and verified in **L
 ## Table of Contents
 1. [System Overview](#system-overview)
 2. [Signal Processing Architecture](#signal-processing-architecture)
-3. [Frequency Bands & ADC Encoding](#frequency-bands--adc-encoding)
-4. [Hardware & PCB Specifications](#hardware--pcb-specifications)
-5. [Connector Pinouts](#connector-pinouts)
-6. [Bill of Materials (BOM Summary)](#bill-of-materials-bom-summary)
-7. [Repository Structure](#repository-structure)
-8. [Bench Testing & Verification](#bench-testing--verification)
-
 ---
 
 ## System Overview
