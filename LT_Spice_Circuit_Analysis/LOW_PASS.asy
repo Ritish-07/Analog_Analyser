@@ -1,0 +1,13 @@
+Version 4
+SymbolType BLOCK
+LINE Normal -64 0 -32 0
+LINE Normal 32 0 64 0
+RECTANGLE Normal 32 32 -32 -32
+TEXT -26 -6 Left 0 LOW_PASS
+TEXT -28 7 Left 0 FRQ_500HZ
+PIN -64 0 BOTTOM 8
+PINATTR PinName Vin
+PINATTR SpiceOrder 1
+PIN 64 0 BOTTOM 8
+PINATTR PinName Vout
+PINATTR SpiceOrder 2
